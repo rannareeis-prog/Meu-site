@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- Essencial para a responsividade em celulares -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Escala Ministerial: sistema para cadastrar usuários e atribuir funções ministeriais na sua igreja.">
+  <title>Escala Ministerial | Cadastro de Usuários em Funções</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== CABEÇALHO + MENU HAMBÚRGUER (funciona só com CSS) ===== -->
+  <header class="topo">
+    <a href="#inicio" class="logo">✝ Escala Ministerial</a>
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </label>
+
+    <nav class="menu">
+      <a href="#recursos">Recursos</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#depoimentos">Líderes</a>
+      <a href="#contato" class="btn btn-pequeno">Cadastrar agora</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section id="inicio" class="hero">
+      <div class="hero-texto">
+        <p class="selo">Sistema para igrejas</p>
+        <h1>Cadastre usuários e coloque cada um na <em>função certa</em></h1>
+        <p>Organize membros, defina funções ministeriais e acabe com as planilhas e os grupos de WhatsApp bagunçados.</p>
+        <a href="#contato" class="btn">Começar cadastro</a>
+        <a href="#modal-cadastro" class="btn btn-contorno">Ver como é</a>
+      </div>
+    </section>
+
+    <!-- ===== RECURSOS ===== -->
+    <section id="recursos" class="secao">
+      <h2>Tudo para gerir funções</h2>
+      <p class="subtitulo">Do cadastro do membro à escala do culto.</p>
+
+      <div class="grade">
+        <article class="cartao">
+          <figure>
+            <img src="img/cadastro.svg" alt="Ícone de cadastro" width="400" height="240" loading="lazy">
+            <figcaption>Cadastro de usuários</figcaption>
+          </figure>
+          <p>Registre nome, contato e disponibilidade de cada membro em um só lugar.</p>
+        </article>
+
+        <article class="cartao">
+          <figure>
+            <img src="img/funcoes.svg" alt="Ícone de funções" width="400" height="240" loading="lazy">
+            <figcaption>Atribuição de funções</figcaption>
+          </figure>
+          <p>Vincule o usuário a uma ou mais funções: louvor, recepção, mídia, infantil e outras.</p>
+        </article>
+
+        <article class="cartao">
+          <figure>
+            <img src="img/escala.svg" alt="Ícone de escala" width="400" height="240" loading="lazy">
+            <figcaption>Escalas organizadas</figcaption>
+          </figure>
+          <p>Monte a escala dos cultos sem conflito de horários.</p>
+        </article>
+
+        <article class="cartao">
+          <figure>
+            <img src="img/acesso.svg" alt="Ícone de acesso" width="400" height="240" loading="lazy">
+            <figcaption>Acesso por login</figcaption>
+          </figure>
+          <p>Cada líder acessa e edita somente o seu ministério.</p>
+        </article>
+
+        <article class="cartao">
+          <figure>
+            <img src="img/relatorio.svg" alt="Ícone de relatório" width="400" height="240" loading="lazy">
+            <figcaption>Relatórios simples</figcaption>
+          </figure>
+          <p>Veja quantos voluntários cada função tem e onde faltam pessoas.</p>
+        </article>
+
+        <article class="cartao">
+          <figure>
+            <img src="img/celular.svg" alt="Ícone de celular" width="400" height="240" loading="lazy">
+            <figcaption>Funciona no celular</figcaption>
+          </figure>
+          <p>Cadastre e consulte funções de qualquer dispositivo.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== COMO FUNCIONA ===== -->
+    <section id="como-funciona" class="secao secao-clara">
+      <div class="sobre">
+        <h2>Como funciona</h2>
+        <ol class="numeros">
+          <li><strong>1</strong> Cadastre o usuário</li>
+          <li><strong>2</strong> Escolha a função ministerial</li>
+          <li><strong>3</strong> Acompanhe a escala</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== DEPOIMENTOS ===== -->
+    <section id="depoimentos" class="secao">
+      <h2>Quem já organiza com a gente</h2>
+      <div class="grade">
+        <blockquote class="cartao">“Em minutos cadastrei toda a equipe de recepção.” <cite>— Ana, Diaconia</cite></blockquote>
+        <blockquote class="cartao">“Acabou o conflito de escala no louvor.” <cite>— Lucas, Louvor</cite></blockquote>
+        <blockquote class="cartao">“Agora sei quem serve em cada função.” <cite>— Pr. Paulo</cite></blockquote>
+      </div>
+    </section>
+
+    <!-- ===== FORMULÁRIO DE CADASTRO ===== -->
+    <section id="contato" class="secao secao-clara">
+      <h2>Cadastrar usuário em uma função</h2>
+      <form class="formulario" action="#" method="post">
+        <label for="nome">Nome completo</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="funcao">Função ministerial</label>
+        <select id="funcao" name="funcao">
+          <option>Louvor e Adoração</option>
+          <option>Recepção e Diaconia</option>
+          <option>Ministério Infantil</option>
+          <option>Mídia e Comunicação</option>
+          <option>Intercessão</option>
+          <option>Ação Social</option>
+        </select>
+
+        <label for="msg">Disponibilidade / observações</label>
+        <textarea id="msg" name="msg" rows="4"></textarea>
+
+        <button type="submit" class="btn">Cadastrar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>© 2026 Escala Ministerial · Brasília - DF</p>
+  </footer>
+
+  <!-- ===== MODAL (elemento interativo, aberto via :target) ===== -->
+  <div id="modal-cadastro" class="modal">
+    <div class="modal-conteudo">
+      <a href="#inicio" class="modal-fechar" aria-label="Fechar">×</a>
+      <h3>👤 → 🎯 Cadastro em 3 passos</h3>
+      <p>Informe os dados do usuário, escolha a função ministerial e pronto: ele já aparece na escala do ministério.</p>
+      <a href="#contato" class="btn">Cadastrar agora</a>
+    </div>
+  </div>
+
+</body>
+</html>
